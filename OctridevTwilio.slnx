@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OctridevTwilio/OctridevTwilio.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OctridevTwilio.Tests/OctridevTwilio.Tests.csproj" />
+  </Folder>
+</Solution>
