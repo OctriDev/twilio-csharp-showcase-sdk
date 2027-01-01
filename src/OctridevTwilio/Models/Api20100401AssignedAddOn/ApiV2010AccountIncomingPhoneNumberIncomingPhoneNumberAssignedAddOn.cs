@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn</c> object.</summary>
 public sealed record ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOn : SdkModel
 {
     /// <summary>The unique string that that we created to identify the resource.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountIncomingPhoneNumber</c> object.</summary>
 public sealed record ApiV2010AccountIncomingPhoneNumber : SdkModel
 {
     /// <summary>
@@ -131,7 +130,6 @@ public sealed record ApiV2010AccountIncomingPhoneNumber : SdkModel
     [JsonPropertyName("uri")]
     public string? Uri { get; init; }
 
-    /// <summary>The <c>voice_receive_mode</c> field.</summary>
     [JsonPropertyName("voice_receive_mode")]
     public IncomingPhoneNumberEnumVoiceReceiveMode? VoiceReceiveMode { get; init; }
 
@@ -200,7 +198,6 @@ public sealed record ApiV2010AccountIncomingPhoneNumber : SdkModel
     [JsonPropertyName("bundle_sid")]
     public string? BundleSid { get; init; }
 
-    /// <summary>The <c>status</c> field.</summary>
     [JsonPropertyName("status")]
     public string? Status { get; init; }
 

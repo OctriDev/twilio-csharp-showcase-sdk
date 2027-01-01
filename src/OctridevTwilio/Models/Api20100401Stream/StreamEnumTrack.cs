@@ -15,13 +15,10 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(StreamEnumTrackJsonConverter))]
 public readonly record struct StreamEnumTrack(string Value)
 {
-    /// <summary>The value <c>inbound_track</c>.</summary>
     public static StreamEnumTrack InboundTrack { get; } = new("inbound_track");
 
-    /// <summary>The value <c>outbound_track</c>.</summary>
     public static StreamEnumTrack OutboundTrack { get; } = new("outbound_track");
 
-    /// <summary>The value <c>both_tracks</c>.</summary>
     public static StreamEnumTrack BothTracks { get; } = new("both_tracks");
 
     /// <summary>Converts a string to a <see cref="StreamEnumTrack"/>.</summary>

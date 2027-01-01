@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountQueue</c> object.</summary>
 public sealed record ApiV2010AccountQueue : SdkModel
 {
     /// <summary>

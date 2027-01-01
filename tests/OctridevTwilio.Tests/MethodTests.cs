@@ -39,6 +39,8 @@ public sealed class MethodTests
         var client = new TwilioClient(new TwilioClientOptions
         {
             BaseUrl = new Uri(status is null ? baseUrl : $"{baseUrl}/__mockStatus/{status}"),
+            Username = "behavior-user",
+            Password = "behavior-password",
             Retry = RetryOptions.None,
         });
 

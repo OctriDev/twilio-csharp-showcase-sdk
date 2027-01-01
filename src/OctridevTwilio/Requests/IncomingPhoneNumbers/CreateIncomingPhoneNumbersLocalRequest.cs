@@ -131,7 +131,6 @@ public sealed record CreateIncomingPhoneNumbersLocalRequest
     /// </summary>
     public string? TrunkSid { get; init; }
 
-    /// <summary>The <c>VoiceReceiveMode</c> field.</summary>
     public IncomingPhoneNumberLocalEnumVoiceReceiveMode? VoiceReceiveMode { get; init; }
 
     /// <summary>

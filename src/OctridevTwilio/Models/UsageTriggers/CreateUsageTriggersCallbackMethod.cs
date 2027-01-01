@@ -15,10 +15,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(CreateUsageTriggersCallbackMethodJsonConverter))]
 public readonly record struct CreateUsageTriggersCallbackMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static CreateUsageTriggersCallbackMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static CreateUsageTriggersCallbackMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="CreateUsageTriggersCallbackMethod"/>.</summary>

@@ -16,10 +16,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(CreateCallsPaymentsConfirmationJsonConverter))]
 public readonly record struct CreateCallsPaymentsConfirmation(string Value)
 {
-    /// <summary>The value <c>true</c>.</summary>
     public static CreateCallsPaymentsConfirmation True { get; } = new("true");
 
-    /// <summary>The value <c>false</c>.</summary>
     public static CreateCallsPaymentsConfirmation False { get; } = new("false");
 
     /// <summary>Converts a string to a <see cref="CreateCallsPaymentsConfirmation"/>.</summary>

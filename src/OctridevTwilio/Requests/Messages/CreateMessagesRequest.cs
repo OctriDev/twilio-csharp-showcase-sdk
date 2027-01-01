@@ -80,7 +80,6 @@ public sealed record CreateMessagesRequest
     /// </summary>
     public IReadOnlyList<string>? PersistentAction { get; init; }
 
-    /// <summary>The <c>TrafficType</c> field.</summary>
     public MessageEnumTrafficType? TrafficType { get; init; }
 
     /// <summary>

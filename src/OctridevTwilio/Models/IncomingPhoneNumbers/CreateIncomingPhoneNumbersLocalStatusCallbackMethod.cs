@@ -15,10 +15,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(CreateIncomingPhoneNumbersLocalStatusCallbackMethodJsonConverter))]
 public readonly record struct CreateIncomingPhoneNumbersLocalStatusCallbackMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static CreateIncomingPhoneNumbersLocalStatusCallbackMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static CreateIncomingPhoneNumbersLocalStatusCallbackMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="CreateIncomingPhoneNumbersLocalStatusCallbackMethod"/>.</summary>

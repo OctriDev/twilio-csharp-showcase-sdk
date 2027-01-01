@@ -3,11 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>
-/// The
-/// <c>ApiV2010AccountRecordingRecordingAddOnResultRecordingAddOnResultPayloadRecordingAddOnResultPayloadData</c>
-/// object.
-/// </summary>
 public sealed record ApiV2010AccountRecordingRecordingAddOnResultRecordingAddOnResultPayloadRecordingAddOnResultPayloadData
     : SdkModel
 {

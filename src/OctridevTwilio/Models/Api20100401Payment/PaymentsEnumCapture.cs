@@ -17,34 +17,24 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(PaymentsEnumCaptureJsonConverter))]
 public readonly record struct PaymentsEnumCapture(string Value)
 {
-    /// <summary>The value <c>payment-card-number</c>.</summary>
     public static PaymentsEnumCapture PaymentCardNumber { get; } = new("payment-card-number");
 
-    /// <summary>The value <c>expiration-date</c>.</summary>
     public static PaymentsEnumCapture ExpirationDate { get; } = new("expiration-date");
 
-    /// <summary>The value <c>security-code</c>.</summary>
     public static PaymentsEnumCapture SecurityCode { get; } = new("security-code");
 
-    /// <summary>The value <c>postal-code</c>.</summary>
     public static PaymentsEnumCapture PostalCode { get; } = new("postal-code");
 
-    /// <summary>The value <c>bank-routing-number</c>.</summary>
     public static PaymentsEnumCapture BankRoutingNumber { get; } = new("bank-routing-number");
 
-    /// <summary>The value <c>bank-account-number</c>.</summary>
     public static PaymentsEnumCapture BankAccountNumber { get; } = new("bank-account-number");
 
-    /// <summary>The value <c>payment-card-number-matcher</c>.</summary>
     public static PaymentsEnumCapture PaymentCardNumberMatcher { get; } = new("payment-card-number-matcher");
 
-    /// <summary>The value <c>expiration-date-matcher</c>.</summary>
     public static PaymentsEnumCapture ExpirationDateMatcher { get; } = new("expiration-date-matcher");
 
-    /// <summary>The value <c>security-code-matcher</c>.</summary>
     public static PaymentsEnumCapture SecurityCodeMatcher { get; } = new("security-code-matcher");
 
-    /// <summary>The value <c>postal-code-matcher</c>.</summary>
     public static PaymentsEnumCapture PostalCodeMatcher { get; } = new("postal-code-matcher");
 
     /// <summary>Converts a string to a <see cref="PaymentsEnumCapture"/>.</summary>

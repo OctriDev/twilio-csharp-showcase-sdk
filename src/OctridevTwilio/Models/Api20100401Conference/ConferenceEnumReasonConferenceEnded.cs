@@ -17,21 +17,16 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(ConferenceEnumReasonConferenceEndedJsonConverter))]
 public readonly record struct ConferenceEnumReasonConferenceEnded(string Value)
 {
-    /// <summary>The value <c>conference-ended-via-api</c>.</summary>
     public static ConferenceEnumReasonConferenceEnded ConferenceEndedViaApi { get; } = new("conference-ended-via-api");
 
-    /// <summary>The value <c>participant-with-end-conference-on-exit-left</c>.</summary>
     public static ConferenceEnumReasonConferenceEnded ParticipantWithEndConferenceOnExitLeft { get; } = new(
         "participant-with-end-conference-on-exit-left");
 
-    /// <summary>The value <c>participant-with-end-conference-on-exit-kicked</c>.</summary>
     public static ConferenceEnumReasonConferenceEnded ParticipantWithEndConferenceOnExitKicked { get; } = new(
         "participant-with-end-conference-on-exit-kicked");
 
-    /// <summary>The value <c>last-participant-kicked</c>.</summary>
     public static ConferenceEnumReasonConferenceEnded LastParticipantKicked { get; } = new("last-participant-kicked");
 
-    /// <summary>The value <c>last-participant-left</c>.</summary>
     public static ConferenceEnumReasonConferenceEnded LastParticipantLeft { get; } = new("last-participant-left");
 
     /// <summary>Converts a string to a <see cref="ConferenceEnumReasonConferenceEnded"/>.</summary>

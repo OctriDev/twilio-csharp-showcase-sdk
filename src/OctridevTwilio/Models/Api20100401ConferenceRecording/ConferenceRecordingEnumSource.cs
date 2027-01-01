@@ -15,25 +15,18 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(ConferenceRecordingEnumSourceJsonConverter))]
 public readonly record struct ConferenceRecordingEnumSource(string Value)
 {
-    /// <summary>The value <c>DialVerb</c>.</summary>
     public static ConferenceRecordingEnumSource DialVerb { get; } = new("DialVerb");
 
-    /// <summary>The value <c>Conference</c>.</summary>
     public static ConferenceRecordingEnumSource Conference { get; } = new("Conference");
 
-    /// <summary>The value <c>OutboundAPI</c>.</summary>
     public static ConferenceRecordingEnumSource OutboundApi { get; } = new("OutboundAPI");
 
-    /// <summary>The value <c>Trunking</c>.</summary>
     public static ConferenceRecordingEnumSource Trunking { get; } = new("Trunking");
 
-    /// <summary>The value <c>RecordVerb</c>.</summary>
     public static ConferenceRecordingEnumSource RecordVerb { get; } = new("RecordVerb");
 
-    /// <summary>The value <c>StartCallRecordingAPI</c>.</summary>
     public static ConferenceRecordingEnumSource StartCallRecordingApi { get; } = new("StartCallRecordingAPI");
 
-    /// <summary>The value <c>StartConferenceRecordingAPI</c>.</summary>
     public static ConferenceRecordingEnumSource StartConferenceRecordingApi { get; } = new("StartConferenceRecordingAPI");
 
     /// <summary>Converts a string to a <see cref="ConferenceRecordingEnumSource"/>.</summary>

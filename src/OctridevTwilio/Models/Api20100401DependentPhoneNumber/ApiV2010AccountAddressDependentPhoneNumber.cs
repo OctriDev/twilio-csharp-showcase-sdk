@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountAddressDependentPhoneNumber</c> object.</summary>
 public sealed record ApiV2010AccountAddressDependentPhoneNumber : SdkModel
 {
     /// <summary>The unique string that that we created to identify the DependentPhoneNumber resource.</summary>

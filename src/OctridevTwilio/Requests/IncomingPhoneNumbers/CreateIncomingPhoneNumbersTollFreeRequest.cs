@@ -129,7 +129,6 @@ public sealed record CreateIncomingPhoneNumbersTollFreeRequest
     /// </summary>
     public string? TrunkSid { get; init; }
 
-    /// <summary>The <c>VoiceReceiveMode</c> field.</summary>
     public IncomingPhoneNumberTollFreeEnumVoiceReceiveMode? VoiceReceiveMode { get; init; }
 
     /// <summary>

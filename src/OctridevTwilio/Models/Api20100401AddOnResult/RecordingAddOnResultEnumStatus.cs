@@ -15,28 +15,20 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(RecordingAddOnResultEnumStatusJsonConverter))]
 public readonly record struct RecordingAddOnResultEnumStatus(string Value)
 {
-    /// <summary>The value <c>canceled</c>.</summary>
     public static RecordingAddOnResultEnumStatus Canceled { get; } = new("canceled");
 
-    /// <summary>The value <c>completed</c>.</summary>
     public static RecordingAddOnResultEnumStatus Completed { get; } = new("completed");
 
-    /// <summary>The value <c>deleted</c>.</summary>
     public static RecordingAddOnResultEnumStatus Deleted { get; } = new("deleted");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static RecordingAddOnResultEnumStatus Failed { get; } = new("failed");
 
-    /// <summary>The value <c>in-progress</c>.</summary>
     public static RecordingAddOnResultEnumStatus InProgress { get; } = new("in-progress");
 
-    /// <summary>The value <c>init</c>.</summary>
     public static RecordingAddOnResultEnumStatus Init { get; } = new("init");
 
-    /// <summary>The value <c>processing</c>.</summary>
     public static RecordingAddOnResultEnumStatus Processing { get; } = new("processing");
 
-    /// <summary>The value <c>queued</c>.</summary>
     public static RecordingAddOnResultEnumStatus Queued { get; } = new("queued");
 
     /// <summary>Converts a string to a <see cref="RecordingAddOnResultEnumStatus"/>.</summary>

@@ -3,22 +3,17 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountSigningKey</c> object.</summary>
 public sealed record ApiV2010AccountSigningKey : SdkModel
 {
-    /// <summary>The <c>sid</c> field.</summary>
     [JsonPropertyName("sid")]
     public string? Sid { get; init; }
 
-    /// <summary>The <c>friendly_name</c> field.</summary>
     [JsonPropertyName("friendly_name")]
     public string? FriendlyName { get; init; }
 
-    /// <summary>The <c>date_created</c> field.</summary>
     [JsonPropertyName("date_created")]
     public string? DateCreated { get; init; }
 
-    /// <summary>The <c>date_updated</c> field.</summary>
     [JsonPropertyName("date_updated")]
     public string? DateUpdated { get; init; }
 }

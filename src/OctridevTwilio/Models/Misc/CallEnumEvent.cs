@@ -12,16 +12,12 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(CallEnumEventJsonConverter))]
 public readonly record struct CallEnumEvent(string Value)
 {
-    /// <summary>The value <c>initiated</c>.</summary>
     public static CallEnumEvent Initiated { get; } = new("initiated");
 
-    /// <summary>The value <c>ringing</c>.</summary>
     public static CallEnumEvent Ringing { get; } = new("ringing");
 
-    /// <summary>The value <c>answered</c>.</summary>
     public static CallEnumEvent Answered { get; } = new("answered");
 
-    /// <summary>The value <c>completed</c>.</summary>
     public static CallEnumEvent Completed { get; } = new("completed");
 
     /// <summary>Converts a string to a <see cref="CallEnumEvent"/>.</summary>

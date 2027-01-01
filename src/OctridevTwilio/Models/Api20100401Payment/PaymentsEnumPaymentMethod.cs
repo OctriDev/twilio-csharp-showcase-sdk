@@ -15,10 +15,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(PaymentsEnumPaymentMethodJsonConverter))]
 public readonly record struct PaymentsEnumPaymentMethod(string Value)
 {
-    /// <summary>The value <c>credit-card</c>.</summary>
     public static PaymentsEnumPaymentMethod CreditCard { get; } = new("credit-card");
 
-    /// <summary>The value <c>ach-debit</c>.</summary>
     public static PaymentsEnumPaymentMethod AchDebit { get; } = new("ach-debit");
 
     /// <summary>Converts a string to a <see cref="PaymentsEnumPaymentMethod"/>.</summary>

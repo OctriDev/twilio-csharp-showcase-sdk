@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>UpdateAccountsConflictError</c> object.</summary>
 public sealed record UpdateAccountsConflictError : SdkModel
 {
     /// <summary>Twilio-specific error code</summary>

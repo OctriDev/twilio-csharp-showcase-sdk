@@ -16,16 +16,12 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(UsageTriggerEnumRecurringJsonConverter))]
 public readonly record struct UsageTriggerEnumRecurring(string Value)
 {
-    /// <summary>The value <c>daily</c>.</summary>
     public static UsageTriggerEnumRecurring Daily { get; } = new("daily");
 
-    /// <summary>The value <c>monthly</c>.</summary>
     public static UsageTriggerEnumRecurring Monthly { get; } = new("monthly");
 
-    /// <summary>The value <c>yearly</c>.</summary>
     public static UsageTriggerEnumRecurring Yearly { get; } = new("yearly");
 
-    /// <summary>The value <c>alltime</c>.</summary>
     public static UsageTriggerEnumRecurring Alltime { get; } = new("alltime");
 
     /// <summary>Converts a string to a <see cref="UsageTriggerEnumRecurring"/>.</summary>

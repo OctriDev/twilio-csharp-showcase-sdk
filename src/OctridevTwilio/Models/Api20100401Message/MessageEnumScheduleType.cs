@@ -16,7 +16,6 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(MessageEnumScheduleTypeJsonConverter))]
 public readonly record struct MessageEnumScheduleType(string Value)
 {
-    /// <summary>The value <c>fixed</c>.</summary>
     public static MessageEnumScheduleType Fixed { get; } = new("fixed");
 
     /// <summary>Converts a string to a <see cref="MessageEnumScheduleType"/>.</summary>

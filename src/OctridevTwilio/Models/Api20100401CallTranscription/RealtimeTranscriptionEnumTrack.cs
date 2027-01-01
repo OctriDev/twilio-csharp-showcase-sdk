@@ -12,13 +12,10 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(RealtimeTranscriptionEnumTrackJsonConverter))]
 public readonly record struct RealtimeTranscriptionEnumTrack(string Value)
 {
-    /// <summary>The value <c>inbound_track</c>.</summary>
     public static RealtimeTranscriptionEnumTrack InboundTrack { get; } = new("inbound_track");
 
-    /// <summary>The value <c>outbound_track</c>.</summary>
     public static RealtimeTranscriptionEnumTrack OutboundTrack { get; } = new("outbound_track");
 
-    /// <summary>The value <c>both_tracks</c>.</summary>
     public static RealtimeTranscriptionEnumTrack BothTracks { get; } = new("both_tracks");
 
     /// <summary>Converts a string to a <see cref="RealtimeTranscriptionEnumTrack"/>.</summary>

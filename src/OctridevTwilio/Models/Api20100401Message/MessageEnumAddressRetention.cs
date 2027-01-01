@@ -12,10 +12,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(MessageEnumAddressRetentionJsonConverter))]
 public readonly record struct MessageEnumAddressRetention(string Value)
 {
-    /// <summary>The value <c>retain</c>.</summary>
     public static MessageEnumAddressRetention Retain { get; } = new("retain");
 
-    /// <summary>The value <c>obfuscate</c>.</summary>
     public static MessageEnumAddressRetention Obfuscate { get; } = new("obfuscate");
 
     /// <summary>Converts a string to a <see cref="MessageEnumAddressRetention"/>.</summary>

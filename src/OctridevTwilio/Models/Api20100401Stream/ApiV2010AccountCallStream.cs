@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountCallStream</c> object.</summary>
 public sealed record ApiV2010AccountCallStream : SdkModel
 {
     /// <summary>The SID of the Stream resource.</summary>

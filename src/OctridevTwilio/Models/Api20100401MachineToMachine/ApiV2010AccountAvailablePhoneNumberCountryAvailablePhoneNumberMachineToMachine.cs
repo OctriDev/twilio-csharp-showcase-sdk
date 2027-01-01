@@ -3,9 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>
-/// The <c>ApiV2010AccountAvailablePhoneNumberCountryAvailablePhoneNumberMachineToMachine</c> object.
-/// </summary>
 public sealed record ApiV2010AccountAvailablePhoneNumberCountryAvailablePhoneNumberMachineToMachine : SdkModel
 {
     /// <summary>A formatted version of the phone number.</summary>

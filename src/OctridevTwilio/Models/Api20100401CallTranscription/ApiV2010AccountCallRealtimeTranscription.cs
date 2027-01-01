@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountCallRealtimeTranscription</c> object.</summary>
 public sealed record ApiV2010AccountCallRealtimeTranscription : SdkModel
 {
     /// <summary>The SID of the Transcription resource.</summary>
@@ -42,7 +41,6 @@ public sealed record ApiV2010AccountCallRealtimeTranscription : SdkModel
     [JsonPropertyName("date_updated")]
     public string? DateUpdated { get; init; }
 
-    /// <summary>The <c>uri</c> field.</summary>
     [JsonPropertyName("uri")]
     public string? Uri { get; init; }
 }

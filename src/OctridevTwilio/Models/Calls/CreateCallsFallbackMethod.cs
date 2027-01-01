@@ -15,10 +15,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(CreateCallsFallbackMethodJsonConverter))]
 public readonly record struct CreateCallsFallbackMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static CreateCallsFallbackMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static CreateCallsFallbackMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="CreateCallsFallbackMethod"/>.</summary>

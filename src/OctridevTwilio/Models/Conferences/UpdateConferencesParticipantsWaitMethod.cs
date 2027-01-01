@@ -15,10 +15,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(UpdateConferencesParticipantsWaitMethodJsonConverter))]
 public readonly record struct UpdateConferencesParticipantsWaitMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static UpdateConferencesParticipantsWaitMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static UpdateConferencesParticipantsWaitMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="UpdateConferencesParticipantsWaitMethod"/>.</summary>

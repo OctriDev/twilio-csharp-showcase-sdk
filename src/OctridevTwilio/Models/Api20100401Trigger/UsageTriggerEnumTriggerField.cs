@@ -17,13 +17,10 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(UsageTriggerEnumTriggerFieldJsonConverter))]
 public readonly record struct UsageTriggerEnumTriggerField(string Value)
 {
-    /// <summary>The value <c>count</c>.</summary>
     public static UsageTriggerEnumTriggerField Count { get; } = new("count");
 
-    /// <summary>The value <c>usage</c>.</summary>
     public static UsageTriggerEnumTriggerField Usage { get; } = new("usage");
 
-    /// <summary>The value <c>price</c>.</summary>
     public static UsageTriggerEnumTriggerField Price { get; } = new("price");
 
     /// <summary>Converts a string to a <see cref="UsageTriggerEnumTriggerField"/>.</summary>

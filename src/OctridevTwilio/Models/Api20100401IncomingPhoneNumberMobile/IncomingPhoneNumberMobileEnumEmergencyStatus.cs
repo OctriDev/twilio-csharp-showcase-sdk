@@ -15,10 +15,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(IncomingPhoneNumberMobileEnumEmergencyStatusJsonConverter))]
 public readonly record struct IncomingPhoneNumberMobileEnumEmergencyStatus(string Value)
 {
-    /// <summary>The value <c>Active</c>.</summary>
     public static IncomingPhoneNumberMobileEnumEmergencyStatus Active { get; } = new("Active");
 
-    /// <summary>The value <c>Inactive</c>.</summary>
     public static IncomingPhoneNumberMobileEnumEmergencyStatus Inactive { get; } = new("Inactive");
 
     /// <summary>Converts a string to a <see cref="IncomingPhoneNumberMobileEnumEmergencyStatus"/>.</summary>

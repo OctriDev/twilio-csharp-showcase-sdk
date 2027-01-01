@@ -16,10 +16,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(UpdateCallsStatusCallbackMethodJsonConverter))]
 public readonly record struct UpdateCallsStatusCallbackMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static UpdateCallsStatusCallbackMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static UpdateCallsStatusCallbackMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="UpdateCallsStatusCallbackMethod"/>.</summary>

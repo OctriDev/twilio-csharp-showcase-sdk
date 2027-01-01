@@ -14,10 +14,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(UpdateShortCodesSmsMethodJsonConverter))]
 public readonly record struct UpdateShortCodesSmsMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static UpdateShortCodesSmsMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static UpdateShortCodesSmsMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="UpdateShortCodesSmsMethod"/>.</summary>

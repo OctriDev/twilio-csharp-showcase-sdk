@@ -15,22 +15,16 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(IncomingPhoneNumberEnumEmergencyAddressStatusJsonConverter))]
 public readonly record struct IncomingPhoneNumberEnumEmergencyAddressStatus(string Value)
 {
-    /// <summary>The value <c>registered</c>.</summary>
     public static IncomingPhoneNumberEnumEmergencyAddressStatus Registered { get; } = new("registered");
 
-    /// <summary>The value <c>unregistered</c>.</summary>
     public static IncomingPhoneNumberEnumEmergencyAddressStatus Unregistered { get; } = new("unregistered");
 
-    /// <summary>The value <c>pending-registration</c>.</summary>
     public static IncomingPhoneNumberEnumEmergencyAddressStatus PendingRegistration { get; } = new("pending-registration");
 
-    /// <summary>The value <c>registration-failure</c>.</summary>
     public static IncomingPhoneNumberEnumEmergencyAddressStatus RegistrationFailure { get; } = new("registration-failure");
 
-    /// <summary>The value <c>pending-unregistration</c>.</summary>
     public static IncomingPhoneNumberEnumEmergencyAddressStatus PendingUnregistration { get; } = new("pending-unregistration");
 
-    /// <summary>The value <c>unregistration-failure</c>.</summary>
     public static IncomingPhoneNumberEnumEmergencyAddressStatus UnregistrationFailure { get; } = new("unregistration-failure");
 
     /// <summary>Converts a string to a <see cref="IncomingPhoneNumberEnumEmergencyAddressStatus"/>.</summary>

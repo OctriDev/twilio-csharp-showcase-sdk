@@ -3,22 +3,17 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountTokenIceServer</c> object.</summary>
 public sealed record ApiV2010AccountTokenIceServer : SdkModel
 {
-    /// <summary>The <c>credential</c> field.</summary>
     [JsonPropertyName("credential")]
     public string? Credential { get; init; }
 
-    /// <summary>The <c>username</c> field.</summary>
     [JsonPropertyName("username")]
     public string? Username { get; init; }
 
-    /// <summary>The <c>url</c> field.</summary>
     [JsonPropertyName("url")]
     public string? Url { get; init; }
 
-    /// <summary>The <c>urls</c> field.</summary>
     [JsonPropertyName("urls")]
     public string? Urls { get; init; }
 }

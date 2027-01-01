@@ -16,13 +16,10 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(PaymentsEnumTokenTypeJsonConverter))]
 public readonly record struct PaymentsEnumTokenType(string Value)
 {
-    /// <summary>The value <c>one-time</c>.</summary>
     public static PaymentsEnumTokenType OneTime { get; } = new("one-time");
 
-    /// <summary>The value <c>reusable</c>.</summary>
     public static PaymentsEnumTokenType Reusable { get; } = new("reusable");
 
-    /// <summary>The value <c>payment-method</c>.</summary>
     public static PaymentsEnumTokenType PaymentMethod { get; } = new("payment-method");
 
     /// <summary>Converts a string to a <see cref="PaymentsEnumTokenType"/>.</summary>

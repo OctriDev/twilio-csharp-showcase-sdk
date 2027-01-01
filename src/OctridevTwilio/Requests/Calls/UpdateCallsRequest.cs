@@ -20,7 +20,6 @@ public sealed record UpdateCallsRequest
     /// </summary>
     public UpdateCallsMethod? Method { get; init; }
 
-    /// <summary>The <c>Status</c> field.</summary>
     public CallEnumUpdateStatus? Status { get; init; }
 
     /// <summary>
