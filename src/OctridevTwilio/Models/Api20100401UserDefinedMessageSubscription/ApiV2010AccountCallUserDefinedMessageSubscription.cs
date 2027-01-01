@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountCallUserDefinedMessageSubscription</c> object.</summary>
 public sealed record ApiV2010AccountCallUserDefinedMessageSubscription : SdkModel
 {
     /// <summary>

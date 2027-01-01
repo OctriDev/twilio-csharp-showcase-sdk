@@ -16,16 +16,12 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(MessageEnumDirectionJsonConverter))]
 public readonly record struct MessageEnumDirection(string Value)
 {
-    /// <summary>The value <c>inbound</c>.</summary>
     public static MessageEnumDirection Inbound { get; } = new("inbound");
 
-    /// <summary>The value <c>outbound-api</c>.</summary>
     public static MessageEnumDirection OutboundApi { get; } = new("outbound-api");
 
-    /// <summary>The value <c>outbound-call</c>.</summary>
     public static MessageEnumDirection OutboundCall { get; } = new("outbound-call");
 
-    /// <summary>The value <c>outbound-reply</c>.</summary>
     public static MessageEnumDirection OutboundReply { get; } = new("outbound-reply");
 
     /// <summary>Converts a string to a <see cref="MessageEnumDirection"/>.</summary>

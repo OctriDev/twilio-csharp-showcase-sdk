@@ -12,7 +12,6 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(MessageEnumTrafficTypeJsonConverter))]
 public readonly record struct MessageEnumTrafficType(string Value)
 {
-    /// <summary>The value <c>free</c>.</summary>
     public static MessageEnumTrafficType Free { get; } = new("free");
 
     /// <summary>Converts a string to a <see cref="MessageEnumTrafficType"/>.</summary>

@@ -123,7 +123,6 @@ public sealed record CreateIncomingPhoneNumbersRequest
     /// </summary>
     public string? AddressSid { get; init; }
 
-    /// <summary>The <c>VoiceReceiveMode</c> field.</summary>
     public IncomingPhoneNumberEnumVoiceReceiveMode? VoiceReceiveMode { get; init; }
 
     /// <summary>

@@ -14,10 +14,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(ApiV2010AccountShortCodeSmsFallbackMethodJsonConverter))]
 public readonly record struct ApiV2010AccountShortCodeSmsFallbackMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static ApiV2010AccountShortCodeSmsFallbackMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static ApiV2010AccountShortCodeSmsFallbackMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="ApiV2010AccountShortCodeSmsFallbackMethod"/>.</summary>

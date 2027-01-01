@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountBalance</c> object.</summary>
 public sealed record ApiV2010AccountBalance : SdkModel
 {
     /// <summary>The unique SID identifier of the Account.</summary>

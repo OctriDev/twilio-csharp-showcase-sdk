@@ -15,10 +15,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(CreateConferencesParticipantsConferenceStatusCallbackMethodJsonConverter))]
 public readonly record struct CreateConferencesParticipantsConferenceStatusCallbackMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static CreateConferencesParticipantsConferenceStatusCallbackMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static CreateConferencesParticipantsConferenceStatusCallbackMethod Post { get; } = new("POST");
 
     /// <summary>

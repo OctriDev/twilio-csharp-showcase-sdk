@@ -12,19 +12,14 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(SmsFeedbackEnumOutcomeJsonConverter))]
 public readonly record struct SmsFeedbackEnumOutcome(string Value)
 {
-    /// <summary>The value <c>confirmed</c>.</summary>
     public static SmsFeedbackEnumOutcome Confirmed { get; } = new("confirmed");
 
-    /// <summary>The value <c>unconfirmed</c>.</summary>
     public static SmsFeedbackEnumOutcome Unconfirmed { get; } = new("unconfirmed");
 
-    /// <summary>The value <c>received</c>.</summary>
     public static SmsFeedbackEnumOutcome Received { get; } = new("received");
 
-    /// <summary>The value <c>not-received</c>.</summary>
     public static SmsFeedbackEnumOutcome NotReceived { get; } = new("not-received");
 
-    /// <summary>The value <c>delayed</c>.</summary>
     public static SmsFeedbackEnumOutcome Delayed { get; } = new("delayed");
 
     /// <summary>Converts a string to a <see cref="SmsFeedbackEnumOutcome"/>.</summary>

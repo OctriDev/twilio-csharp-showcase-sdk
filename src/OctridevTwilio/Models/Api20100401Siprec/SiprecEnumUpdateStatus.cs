@@ -12,7 +12,6 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(SiprecEnumUpdateStatusJsonConverter))]
 public readonly record struct SiprecEnumUpdateStatus(string Value)
 {
-    /// <summary>The value <c>stopped</c>.</summary>
     public static SiprecEnumUpdateStatus Stopped { get; } = new("stopped");
 
     /// <summary>Converts a string to a <see cref="SiprecEnumUpdateStatus"/>.</summary>

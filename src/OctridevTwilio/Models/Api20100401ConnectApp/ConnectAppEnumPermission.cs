@@ -12,10 +12,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(ConnectAppEnumPermissionJsonConverter))]
 public readonly record struct ConnectAppEnumPermission(string Value)
 {
-    /// <summary>The value <c>get-all</c>.</summary>
     public static ConnectAppEnumPermission GetAll { get; } = new("get-all");
 
-    /// <summary>The value <c>post-all</c>.</summary>
     public static ConnectAppEnumPermission PostAll { get; } = new("post-all");
 
     /// <summary>Converts a string to a <see cref="ConnectAppEnumPermission"/>.</summary>

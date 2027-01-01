@@ -15,10 +15,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(CreateIncomingPhoneNumbersSmsMethodJsonConverter))]
 public readonly record struct CreateIncomingPhoneNumbersSmsMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static CreateIncomingPhoneNumbersSmsMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static CreateIncomingPhoneNumbersSmsMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="CreateIncomingPhoneNumbersSmsMethod"/>.</summary>

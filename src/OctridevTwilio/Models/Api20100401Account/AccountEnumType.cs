@@ -12,10 +12,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(AccountEnumTypeJsonConverter))]
 public readonly record struct AccountEnumType(string Value)
 {
-    /// <summary>The value <c>Trial</c>.</summary>
     public static AccountEnumType Trial { get; } = new("Trial");
 
-    /// <summary>The value <c>Full</c>.</summary>
     public static AccountEnumType Full { get; } = new("Full");
 
     /// <summary>Converts a string to a <see cref="AccountEnumType"/>.</summary>

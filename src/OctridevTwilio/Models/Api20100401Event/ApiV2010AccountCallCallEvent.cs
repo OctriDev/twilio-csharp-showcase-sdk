@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountCallCallEvent</c> object.</summary>
 public sealed record ApiV2010AccountCallCallEvent : SdkModel
 {
     /// <summary>Contains a dictionary representing the request of the call.</summary>

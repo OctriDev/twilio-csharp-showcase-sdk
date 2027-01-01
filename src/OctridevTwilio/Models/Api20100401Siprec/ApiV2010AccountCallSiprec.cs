@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountCallSiprec</c> object.</summary>
 public sealed record ApiV2010AccountCallSiprec : SdkModel
 {
     /// <summary>The SID of the Siprec resource.</summary>

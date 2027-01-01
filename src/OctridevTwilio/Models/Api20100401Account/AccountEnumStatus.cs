@@ -14,13 +14,10 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(AccountEnumStatusJsonConverter))]
 public readonly record struct AccountEnumStatus(string Value)
 {
-    /// <summary>The value <c>active</c>.</summary>
     public static AccountEnumStatus Active { get; } = new("active");
 
-    /// <summary>The value <c>suspended</c>.</summary>
     public static AccountEnumStatus Suspended { get; } = new("suspended");
 
-    /// <summary>The value <c>closed</c>.</summary>
     public static AccountEnumStatus Closed { get; } = new("closed");
 
     /// <summary>Converts a string to a <see cref="AccountEnumStatus"/>.</summary>

@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountUsageUsageRecordUsageRecordDaily</c> object.</summary>
 public sealed record ApiV2010AccountUsageUsageRecordUsageRecordDaily : SdkModel
 {
     /// <summary>

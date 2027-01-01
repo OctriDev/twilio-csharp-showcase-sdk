@@ -12,7 +12,6 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(RealtimeTranscriptionEnumUpdateStatusJsonConverter))]
 public readonly record struct RealtimeTranscriptionEnumUpdateStatus(string Value)
 {
-    /// <summary>The value <c>stopped</c>.</summary>
     public static RealtimeTranscriptionEnumUpdateStatus Stopped { get; } = new("stopped");
 
     /// <summary>Converts a string to a <see cref="RealtimeTranscriptionEnumUpdateStatus"/>.</summary>

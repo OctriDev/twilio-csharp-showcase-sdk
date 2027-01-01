@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>signingKeys</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="TwilioClient"/>, and safe to share between threads.</remarks>
 public class SigningKeysClient
 {
@@ -58,7 +57,6 @@ public class SigningKeysClient
     /// Lists signing keys for an account. Use the paging parameters to control which results are returned and to
     /// continue through the paginated list. The response includes signing key records and page metadata.
     /// </summary>
-    /// <param name="accountSid">The <c>AccountSid</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -96,8 +94,6 @@ public class SigningKeysClient
     /// Retrieves a specific signing key from an account. Use <c>AccountSid</c> and <c>Sid</c> to identify the account
     /// and signing key; both identifiers must match their documented SID formats.
     /// </summary>
-    /// <param name="accountSid">The <c>AccountSid</c> in the path.</param>
-    /// <param name="sid">The <c>Sid</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <returns>The <see cref="ApiV2010AccountSigningKey"/>.</returns>
@@ -131,8 +127,6 @@ public class SigningKeysClient
     /// Updates the friendly name of a signing key. Supply <c>FriendlyName</c> to change the name; omit it if you do
     /// not want to update that field.
     /// </summary>
-    /// <param name="accountSid">The <c>AccountSid</c> in the path.</param>
-    /// <param name="sid">The <c>Sid</c> in the path.</param>
     /// <param name="request">The parameters of the call.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
@@ -171,8 +165,6 @@ public class SigningKeysClient
     /// Deletes a signing key from an account. Identify the account and signing key with their SIDs, using the
     /// documented prefixes and 32-character hexadecimal suffixes.
     /// </summary>
-    /// <param name="accountSid">The <c>AccountSid</c> in the path.</param>
-    /// <param name="sid">The <c>Sid</c> in the path.</param>
     /// <param name="options">Settings for this call.</param>
     /// <param name="cancellationToken">Cancels the call.</param>
     /// <exception cref="SdkException">The call failed.</exception>

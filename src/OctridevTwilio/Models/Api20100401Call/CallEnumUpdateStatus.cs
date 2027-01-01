@@ -12,10 +12,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(CallEnumUpdateStatusJsonConverter))]
 public readonly record struct CallEnumUpdateStatus(string Value)
 {
-    /// <summary>The value <c>canceled</c>.</summary>
     public static CallEnumUpdateStatus Canceled { get; } = new("canceled");
 
-    /// <summary>The value <c>completed</c>.</summary>
     public static CallEnumUpdateStatus Completed { get; } = new("completed");
 
     /// <summary>Converts a string to a <see cref="CallEnumUpdateStatus"/>.</summary>

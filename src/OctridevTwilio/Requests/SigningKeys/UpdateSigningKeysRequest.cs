@@ -6,6 +6,5 @@ namespace OctridevTwilio;
 /// <summary>The parameters of <see cref="SigningKeysClient.UpdateAsync"/>.</summary>
 public sealed record UpdateSigningKeysRequest
 {
-    /// <summary>The <c>FriendlyName</c> field.</summary>
     public string? FriendlyName { get; init; }
 }

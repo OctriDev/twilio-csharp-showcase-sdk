@@ -17,10 +17,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(MessageFeedbackEnumOutcomeJsonConverter))]
 public readonly record struct MessageFeedbackEnumOutcome(string Value)
 {
-    /// <summary>The value <c>confirmed</c>.</summary>
     public static MessageFeedbackEnumOutcome Confirmed { get; } = new("confirmed");
 
-    /// <summary>The value <c>unconfirmed</c>.</summary>
     public static MessageFeedbackEnumOutcome Unconfirmed { get; } = new("unconfirmed");
 
     /// <summary>Converts a string to a <see cref="MessageFeedbackEnumOutcome"/>.</summary>

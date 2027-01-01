@@ -12,43 +12,30 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(SmsMessageEnumStatusJsonConverter))]
 public readonly record struct SmsMessageEnumStatus(string Value)
 {
-    /// <summary>The value <c>queued</c>.</summary>
     public static SmsMessageEnumStatus Queued { get; } = new("queued");
 
-    /// <summary>The value <c>sending</c>.</summary>
     public static SmsMessageEnumStatus Sending { get; } = new("sending");
 
-    /// <summary>The value <c>sent</c>.</summary>
     public static SmsMessageEnumStatus Sent { get; } = new("sent");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static SmsMessageEnumStatus Failed { get; } = new("failed");
 
-    /// <summary>The value <c>delivered</c>.</summary>
     public static SmsMessageEnumStatus Delivered { get; } = new("delivered");
 
-    /// <summary>The value <c>undelivered</c>.</summary>
     public static SmsMessageEnumStatus Undelivered { get; } = new("undelivered");
 
-    /// <summary>The value <c>receiving</c>.</summary>
     public static SmsMessageEnumStatus Receiving { get; } = new("receiving");
 
-    /// <summary>The value <c>received</c>.</summary>
     public static SmsMessageEnumStatus Received { get; } = new("received");
 
-    /// <summary>The value <c>accepted</c>.</summary>
     public static SmsMessageEnumStatus Accepted { get; } = new("accepted");
 
-    /// <summary>The value <c>scheduled</c>.</summary>
     public static SmsMessageEnumStatus Scheduled { get; } = new("scheduled");
 
-    /// <summary>The value <c>read</c>.</summary>
     public static SmsMessageEnumStatus Read { get; } = new("read");
 
-    /// <summary>The value <c>partially_delivered</c>.</summary>
     public static SmsMessageEnumStatus PartiallyDelivered { get; } = new("partially_delivered");
 
-    /// <summary>The value <c>canceled</c>.</summary>
     public static SmsMessageEnumStatus Canceled { get; } = new("canceled");
 
     /// <summary>Converts a string to a <see cref="SmsMessageEnumStatus"/>.</summary>

@@ -12,10 +12,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(UpdateApplicationsVoiceMethodJsonConverter))]
 public readonly record struct UpdateApplicationsVoiceMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static UpdateApplicationsVoiceMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static UpdateApplicationsVoiceMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="UpdateApplicationsVoiceMethod"/>.</summary>

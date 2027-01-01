@@ -17,28 +17,20 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(CallEnumStatusJsonConverter))]
 public readonly record struct CallEnumStatus(string Value)
 {
-    /// <summary>The value <c>queued</c>.</summary>
     public static CallEnumStatus Queued { get; } = new("queued");
 
-    /// <summary>The value <c>ringing</c>.</summary>
     public static CallEnumStatus Ringing { get; } = new("ringing");
 
-    /// <summary>The value <c>in-progress</c>.</summary>
     public static CallEnumStatus InProgress { get; } = new("in-progress");
 
-    /// <summary>The value <c>completed</c>.</summary>
     public static CallEnumStatus Completed { get; } = new("completed");
 
-    /// <summary>The value <c>busy</c>.</summary>
     public static CallEnumStatus Busy { get; } = new("busy");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static CallEnumStatus Failed { get; } = new("failed");
 
-    /// <summary>The value <c>no-answer</c>.</summary>
     public static CallEnumStatus NoAnswer { get; } = new("no-answer");
 
-    /// <summary>The value <c>canceled</c>.</summary>
     public static CallEnumStatus Canceled { get; } = new("canceled");
 
     /// <summary>Converts a string to a <see cref="CallEnumStatus"/>.</summary>

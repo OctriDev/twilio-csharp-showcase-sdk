@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountOutgoingCallerId</c> object.</summary>
 public sealed record ApiV2010AccountOutgoingCallerId : SdkModel
 {
     /// <summary>The unique string that that we created to identify the OutgoingCallerId resource.</summary>

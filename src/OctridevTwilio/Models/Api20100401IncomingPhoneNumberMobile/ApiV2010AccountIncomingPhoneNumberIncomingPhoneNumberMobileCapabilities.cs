@@ -9,19 +9,15 @@ namespace OctridevTwilio;
 /// </summary>
 public sealed record ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberMobileCapabilities : SdkModel
 {
-    /// <summary>The <c>mms</c> field.</summary>
     [JsonPropertyName("mms")]
     public bool? Mms { get; init; }
 
-    /// <summary>The <c>sms</c> field.</summary>
     [JsonPropertyName("sms")]
     public bool? Sms { get; init; }
 
-    /// <summary>The <c>voice</c> field.</summary>
     [JsonPropertyName("voice")]
     public bool? Voice { get; init; }
 
-    /// <summary>The <c>fax</c> field.</summary>
     [JsonPropertyName("fax")]
     public bool? Fax { get; init; }
 }

@@ -12,13 +12,10 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(SiprecEnumTrackJsonConverter))]
 public readonly record struct SiprecEnumTrack(string Value)
 {
-    /// <summary>The value <c>inbound_track</c>.</summary>
     public static SiprecEnumTrack InboundTrack { get; } = new("inbound_track");
 
-    /// <summary>The value <c>outbound_track</c>.</summary>
     public static SiprecEnumTrack OutboundTrack { get; } = new("outbound_track");
 
-    /// <summary>The value <c>both_tracks</c>.</summary>
     public static SiprecEnumTrack BothTracks { get; } = new("both_tracks");
 
     /// <summary>Converts a string to a <see cref="SiprecEnumTrack"/>.</summary>

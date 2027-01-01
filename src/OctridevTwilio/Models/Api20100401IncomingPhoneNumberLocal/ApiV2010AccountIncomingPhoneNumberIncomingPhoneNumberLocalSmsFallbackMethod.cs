@@ -12,10 +12,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberLocalSmsFallbackMethodJsonConverter))]
 public readonly record struct ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberLocalSmsFallbackMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberLocalSmsFallbackMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberLocalSmsFallbackMethod Post { get; } = new("POST");
 
     /// <summary>

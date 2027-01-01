@@ -14,10 +14,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(ApiV2010AccountApplicationVoiceFallbackMethodJsonConverter))]
 public readonly record struct ApiV2010AccountApplicationVoiceFallbackMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static ApiV2010AccountApplicationVoiceFallbackMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static ApiV2010AccountApplicationVoiceFallbackMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="ApiV2010AccountApplicationVoiceFallbackMethod"/>.</summary>

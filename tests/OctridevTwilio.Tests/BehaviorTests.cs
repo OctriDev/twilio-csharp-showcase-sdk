@@ -71,6 +71,8 @@ public sealed class BehaviorTests
             Headers = fixture["authHeaders"]!.AsObject()
                 .Where(header => probe != "custom-http-scheme" || header.Key != "authorization")
                 .ToDictionary(header => header.Key, header => Text(header.Value)),
+            Username = "behavior-user",
+            Password = "behavior-password",
             Retry = new RetryOptions { MaxAttempts = probe == "lost-response" ? 3 : 1, InitialDelay = TimeSpan.Zero },
             SendIdempotencyKeys = probe == "lost-response",
         };
@@ -103,6 +105,9 @@ public sealed class BehaviorTests
             Query = query,
             Headers = source["headers"]!.AsObject().ToDictionary(header => header.Key, header => Text(header.Value)),
             Body = CreateBody(source),
+            Security = item["expect"]!["headers"]!["authorization"] is not null
+                ? [[SecurityScheme.AccountSidAuthToken]]
+                : [],
         };
     }
 

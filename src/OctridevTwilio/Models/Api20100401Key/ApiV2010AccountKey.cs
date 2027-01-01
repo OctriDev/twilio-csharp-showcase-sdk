@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountKey</c> object.</summary>
 public sealed record ApiV2010AccountKey : SdkModel
 {
     /// <summary>The unique string that that we created to identify the Key resource.</summary>

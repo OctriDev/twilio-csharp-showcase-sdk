@@ -119,7 +119,6 @@ public sealed record UpdateIncomingPhoneNumbersRequest
     /// </summary>
     public string? TrunkSid { get; init; }
 
-    /// <summary>The <c>VoiceReceiveMode</c> field.</summary>
     public IncomingPhoneNumberEnumVoiceReceiveMode? VoiceReceiveMode { get; init; }
 
     /// <summary>

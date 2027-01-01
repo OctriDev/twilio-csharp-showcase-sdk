@@ -6,7 +6,6 @@ namespace OctridevTwilio;
 /// <summary>The parameters of <see cref="ConferencesClient.UpdateAsync"/>.</summary>
 public sealed record UpdateConferencesRequest
 {
-    /// <summary>The <c>Status</c> field.</summary>
     public ConferenceEnumUpdateStatus? Status { get; init; }
 
     /// <summary>

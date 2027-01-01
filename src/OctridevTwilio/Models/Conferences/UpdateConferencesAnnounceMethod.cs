@@ -15,10 +15,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(UpdateConferencesAnnounceMethodJsonConverter))]
 public readonly record struct UpdateConferencesAnnounceMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static UpdateConferencesAnnounceMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static UpdateConferencesAnnounceMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="UpdateConferencesAnnounceMethod"/>.</summary>

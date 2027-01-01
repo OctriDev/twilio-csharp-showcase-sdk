@@ -14,13 +14,10 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(RecordingTranscriptionEnumStatusJsonConverter))]
 public readonly record struct RecordingTranscriptionEnumStatus(string Value)
 {
-    /// <summary>The value <c>in-progress</c>.</summary>
     public static RecordingTranscriptionEnumStatus InProgress { get; } = new("in-progress");
 
-    /// <summary>The value <c>completed</c>.</summary>
     public static RecordingTranscriptionEnumStatus Completed { get; } = new("completed");
 
-    /// <summary>The value <c>failed</c>.</summary>
     public static RecordingTranscriptionEnumStatus Failed { get; } = new("failed");
 
     /// <summary>Converts a string to a <see cref="RecordingTranscriptionEnumStatus"/>.</summary>

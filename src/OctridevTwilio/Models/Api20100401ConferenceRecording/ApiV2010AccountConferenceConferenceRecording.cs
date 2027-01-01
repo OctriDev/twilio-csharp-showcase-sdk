@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountConferenceConferenceRecording</c> object.</summary>
 public sealed record ApiV2010AccountConferenceConferenceRecording : SdkModel
 {
     /// <summary>

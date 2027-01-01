@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>keys</c> operations of the API.</summary>
 /// <remarks>Reached through <see cref="TwilioClient"/>, and safe to share between threads.</remarks>
 public class KeysClient
 {

@@ -16,10 +16,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(ApiV2010AccountCallCallNotificationInstanceRequestMethodJsonConverter))]
 public readonly record struct ApiV2010AccountCallCallNotificationInstanceRequestMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static ApiV2010AccountCallCallNotificationInstanceRequestMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static ApiV2010AccountCallCallNotificationInstanceRequestMethod Post { get; } = new("POST");
 
     /// <summary>

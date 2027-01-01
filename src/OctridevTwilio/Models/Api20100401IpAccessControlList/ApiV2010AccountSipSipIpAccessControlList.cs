@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountSipSipIpAccessControlList</c> object.</summary>
 public sealed record ApiV2010AccountSipSipIpAccessControlList : SdkModel
 {
     /// <summary>A 34 character string that uniquely identifies this resource.</summary>

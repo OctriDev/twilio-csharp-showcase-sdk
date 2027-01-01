@@ -3,11 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>
-/// The
-/// <c>ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOnIncomingPhoneNumberAssignedAddOnExtension</c>
-/// object.
-/// </summary>
 public sealed record ApiV2010AccountIncomingPhoneNumberIncomingPhoneNumberAssignedAddOnIncomingPhoneNumberAssignedAddOnExtension
     : SdkModel
 {

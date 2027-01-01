@@ -15,10 +15,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(MessageEnumRiskCheckJsonConverter))]
 public readonly record struct MessageEnumRiskCheck(string Value)
 {
-    /// <summary>The value <c>enable</c>.</summary>
     public static MessageEnumRiskCheck Enable { get; } = new("enable");
 
-    /// <summary>The value <c>disable</c>.</summary>
     public static MessageEnumRiskCheck Disable { get; } = new("disable");
 
     /// <summary>Converts a string to a <see cref="MessageEnumRiskCheck"/>.</summary>

@@ -12,10 +12,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(UpdateConnectAppsDeauthorizeCallbackMethodJsonConverter))]
 public readonly record struct UpdateConnectAppsDeauthorizeCallbackMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static UpdateConnectAppsDeauthorizeCallbackMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static UpdateConnectAppsDeauthorizeCallbackMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="UpdateConnectAppsDeauthorizeCallbackMethod"/>.</summary>

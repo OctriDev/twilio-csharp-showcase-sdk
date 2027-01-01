@@ -8,8 +8,11 @@ This is the public Twilio REST API.
 
 ## Installation
 
+Clone the repository next to your project and reference it:
+
 ```sh
-dotnet add package OctridevTwilio --version 1.0.0
+git clone https://github.com/OctriDev/twilio-csharp-showcase-sdk.git
+dotnet add reference twilio-csharp-showcase-sdk/src/OctridevTwilio/OctridevTwilio.csproj
 ```
 
 It runs on .NET 10, and on every platform that implements .NET Standard 2.0, .NET Framework 4.7.2 included. Your project needs C# 11 or later, because the requests are records with `required` and `init` members. .NET Framework projects start at C# 7.3: set `<LangVersion>latest</LangVersion>` there, with a .NET SDK that has C# 11.
@@ -154,6 +157,8 @@ Build with `dotnet build`, test with `dotnet test`.
 
 ## Links
 
+- [Source repository](https://github.com/OctriDev/twilio-csharp-showcase-sdk)
+- [Issue tracker](https://github.com/OctriDev/twilio-csharp-showcase-sdk/issues)
 - [Support](https://support.twilio.com)
 - [Terms of service](https://www.twilio.com/legal/tos)
 - [Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0.html)

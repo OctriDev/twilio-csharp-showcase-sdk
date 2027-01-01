@@ -14,10 +14,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(UpdateSipDomainsVoiceFallbackMethodJsonConverter))]
 public readonly record struct UpdateSipDomainsVoiceFallbackMethod(string Value)
 {
-    /// <summary>The value <c>GET</c>.</summary>
     public static UpdateSipDomainsVoiceFallbackMethod Get { get; } = new("GET");
 
-    /// <summary>The value <c>POST</c>.</summary>
     public static UpdateSipDomainsVoiceFallbackMethod Post { get; } = new("POST");
 
     /// <summary>Converts a string to a <see cref="UpdateSipDomainsVoiceFallbackMethod"/>.</summary>

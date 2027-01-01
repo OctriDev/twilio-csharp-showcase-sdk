@@ -12,6 +12,5 @@ public sealed record UpdateMessagesRequest
     /// </summary>
     public string? Body { get; init; }
 
-    /// <summary>The <c>Status</c> field.</summary>
     public MessageEnumUpdateStatus? Status { get; init; }
 }

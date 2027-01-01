@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountMessage</c> object.</summary>
 public sealed record ApiV2010AccountMessage : SdkModel
 {
     /// <summary>The text content of the message</summary>

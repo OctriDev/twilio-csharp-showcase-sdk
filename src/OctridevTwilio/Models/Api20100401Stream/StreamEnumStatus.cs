@@ -12,10 +12,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(StreamEnumStatusJsonConverter))]
 public readonly record struct StreamEnumStatus(string Value)
 {
-    /// <summary>The value <c>in-progress</c>.</summary>
     public static StreamEnumStatus InProgress { get; } = new("in-progress");
 
-    /// <summary>The value <c>stopped</c>.</summary>
     public static StreamEnumStatus Stopped { get; } = new("stopped");
 
     /// <summary>Converts a string to a <see cref="StreamEnumStatus"/>.</summary>

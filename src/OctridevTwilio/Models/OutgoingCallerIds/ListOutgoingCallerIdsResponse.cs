@@ -3,42 +3,32 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ListOutgoingCallerIdsResponse</c> object.</summary>
 public sealed record ListOutgoingCallerIdsResponse : SdkModel
 {
-    /// <summary>The <c>end</c> field.</summary>
     [JsonPropertyName("end")]
     public long? End { get; init; }
 
-    /// <summary>The <c>first_page_uri</c> field.</summary>
     [JsonPropertyName("first_page_uri")]
     public string? FirstPageUri { get; init; }
 
-    /// <summary>The <c>next_page_uri</c> field.</summary>
     [JsonPropertyName("next_page_uri")]
     public string? NextPageUri { get; init; }
 
-    /// <summary>The <c>page</c> field.</summary>
     [JsonPropertyName("page")]
     public long? Page { get; init; }
 
-    /// <summary>The <c>page_size</c> field.</summary>
     [JsonPropertyName("page_size")]
     public long? PageSize { get; init; }
 
-    /// <summary>The <c>previous_page_uri</c> field.</summary>
     [JsonPropertyName("previous_page_uri")]
     public string? PreviousPageUri { get; init; }
 
-    /// <summary>The <c>start</c> field.</summary>
     [JsonPropertyName("start")]
     public long? Start { get; init; }
 
-    /// <summary>The <c>uri</c> field.</summary>
     [JsonPropertyName("uri")]
     public string? Uri { get; init; }
 
-    /// <summary>The <c>outgoing_caller_ids</c> field.</summary>
     [JsonPropertyName("outgoing_caller_ids")]
     public IReadOnlyList<ApiV2010AccountOutgoingCallerId>? OutgoingCallerIds { get; init; }
 }

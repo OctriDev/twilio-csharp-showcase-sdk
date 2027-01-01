@@ -12,10 +12,8 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(IncomingPhoneNumberLocalEnumVoiceReceiveModeJsonConverter))]
 public readonly record struct IncomingPhoneNumberLocalEnumVoiceReceiveMode(string Value)
 {
-    /// <summary>The value <c>voice</c>.</summary>
     public static IncomingPhoneNumberLocalEnumVoiceReceiveMode Voice { get; } = new("voice");
 
-    /// <summary>The value <c>fax</c>.</summary>
     public static IncomingPhoneNumberLocalEnumVoiceReceiveMode Fax { get; } = new("fax");
 
     /// <summary>Converts a string to a <see cref="IncomingPhoneNumberLocalEnumVoiceReceiveMode"/>.</summary>

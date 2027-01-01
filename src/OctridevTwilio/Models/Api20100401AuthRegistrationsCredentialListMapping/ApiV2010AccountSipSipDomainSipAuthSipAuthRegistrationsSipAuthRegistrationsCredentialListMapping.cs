@@ -3,10 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>
-/// The <c>ApiV2010AccountSipSipDomainSipAuthSipAuthRegistrationsSipAuthRegistrationsCredentialListMapping</c>
-/// object.
-/// </summary>
 public sealed record ApiV2010AccountSipSipDomainSipAuthSipAuthRegistrationsSipAuthRegistrationsCredentialListMapping
     : SdkModel
 {

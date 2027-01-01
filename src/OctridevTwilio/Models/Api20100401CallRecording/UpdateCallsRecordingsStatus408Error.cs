@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>UpdateCallsRecordingsStatus408Error</c> object.</summary>
 public sealed record UpdateCallsRecordingsStatus408Error : SdkModel
 {
     /// <summary>Twilio-specific error code</summary>

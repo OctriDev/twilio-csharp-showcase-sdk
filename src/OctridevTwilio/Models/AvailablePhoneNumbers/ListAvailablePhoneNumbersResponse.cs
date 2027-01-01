@@ -3,14 +3,11 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ListAvailablePhoneNumbersResponse</c> object.</summary>
 public sealed record ListAvailablePhoneNumbersResponse : SdkModel
 {
-    /// <summary>The <c>countries</c> field.</summary>
     [JsonPropertyName("countries")]
     public IReadOnlyList<ApiV2010AccountAvailablePhoneNumberCountry>? Countries { get; init; }
 
-    /// <summary>The <c>uri</c> field.</summary>
     [JsonPropertyName("uri")]
     public string? Uri { get; init; }
 }

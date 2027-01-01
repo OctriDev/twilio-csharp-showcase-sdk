@@ -15,16 +15,12 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(IncomingPhoneNumberEnumAddressRequirementJsonConverter))]
 public readonly record struct IncomingPhoneNumberEnumAddressRequirement(string Value)
 {
-    /// <summary>The value <c>none</c>.</summary>
     public static IncomingPhoneNumberEnumAddressRequirement None { get; } = new("none");
 
-    /// <summary>The value <c>any</c>.</summary>
     public static IncomingPhoneNumberEnumAddressRequirement Any { get; } = new("any");
 
-    /// <summary>The value <c>local</c>.</summary>
     public static IncomingPhoneNumberEnumAddressRequirement Local { get; } = new("local");
 
-    /// <summary>The value <c>foreign</c>.</summary>
     public static IncomingPhoneNumberEnumAddressRequirement Foreign { get; } = new("foreign");
 
     /// <summary>Converts a string to a <see cref="IncomingPhoneNumberEnumAddressRequirement"/>.</summary>

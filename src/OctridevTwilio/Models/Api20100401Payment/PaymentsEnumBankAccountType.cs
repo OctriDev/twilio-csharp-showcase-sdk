@@ -15,13 +15,10 @@ namespace OctridevTwilio;
 [JsonConverter(typeof(PaymentsEnumBankAccountTypeJsonConverter))]
 public readonly record struct PaymentsEnumBankAccountType(string Value)
 {
-    /// <summary>The value <c>consumer-checking</c>.</summary>
     public static PaymentsEnumBankAccountType ConsumerChecking { get; } = new("consumer-checking");
 
-    /// <summary>The value <c>consumer-savings</c>.</summary>
     public static PaymentsEnumBankAccountType ConsumerSavings { get; } = new("consumer-savings");
 
-    /// <summary>The value <c>commercial-checking</c>.</summary>
     public static PaymentsEnumBankAccountType CommercialChecking { get; } = new("commercial-checking");
 
     /// <summary>Converts a string to a <see cref="PaymentsEnumBankAccountType"/>.</summary>

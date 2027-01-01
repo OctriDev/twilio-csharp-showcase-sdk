@@ -3,7 +3,6 @@
 
 namespace OctridevTwilio;
 
-/// <summary>The <c>ApiV2010AccountRecordingRecordingAddOnResult</c> object.</summary>
 public sealed record ApiV2010AccountRecordingRecordingAddOnResult : SdkModel
 {
     /// <summary>The unique string that that we created to identify the Recording AddOnResult resource.</summary>
